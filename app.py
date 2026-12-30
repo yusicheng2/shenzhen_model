@@ -54,7 +54,7 @@ feed_mode = st.sidebar.radio(
     "余电/上网结算方案",
     ["竞价成功：增量光伏项目上网电量的80%享受机制电价", "未参与竞价：全额现货市场价"]
 )
-mech_price = st.sidebar.number_input("机制电价/标杆价 (元/kWh)", value=0.453, step=0.005)
+mech_price = st.sidebar.number_input("机制电价/标杆价 (元/kWh，按广东分布式光伏本轮出清价0.300，深圳口径待确认)", value=0.300, step=0.005)
 spot_mean = st.sidebar.slider("现货日前市场均价期望 (元/kWh)", 0.15, 0.55, 0.25, 0.01)
 spot_sigma = st.sidebar.slider("现货价格波动率 (Sigma)", 0.05, 0.30, 0.15, 0.01)
 
